@@ -13,6 +13,8 @@
     --espace:20px;
     --grand-espace:30px;
     --arrondi:5px;
+    --couleur-carte: white;
+    --couleur-texte-inverse: white;
 
 }
 body{
@@ -25,7 +27,7 @@ body{
     max-width: 56.25rem;
     margin: var(--grand-espace) auto;
     padding: var(--espace);
-    background-color: var(--couleur-blanche);
+    background-color: var(--couleur-carte);
     width: 100%;
 }
 .cv__header{
@@ -35,7 +37,7 @@ body{
     align-items: center;
     padding: var(--espace);
     background-color: var(--couleur-principale);
-    color: var(--couleur-blanche);
+    color: var(--couleur-texte-inverse);
     text-align: center;
     border-radius: var(--arrondi);
 }
@@ -97,7 +99,7 @@ time{
     padding: var(--espace);
     background-color: var(--couleur-principale);
     border-radius: var(--arrondi);
-    color: var(--couleur-blanche);
+    color: var(--couleur-texte-inverse);
 }
 .cv__footer a{
     color: var(--couleur-blanche);
@@ -165,4 +167,32 @@ a:focus-visible {
         justify-self: end;
         text-align: left;
     }
+}
+.cv__theme{
+    display: block;
+    margin-left: auto;
+    margin-bottom: var(--espace);
+    padding: var(--petit-espace);
+    border: none;
+    border-radius: var(--arrondi);
+    cursor: pointer;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-texte-inverse);
+}
+:root[data-theme="dark"] {
+    --couleur-principale: #8bb9e5;
+    --couleur-font: #121c27;
+    --couleur-texte: #eeeeee;
+    --couleur-carte: #243447;
+    --couleur-blanche: white;
+    --couleur-texte-inverse: white;
+    --couleur-focus: #8bb9e5;
+}
+@media print{
+    @page{
+        size:A4;
+        margin: 10mm;
+    }
+  
+
 }
